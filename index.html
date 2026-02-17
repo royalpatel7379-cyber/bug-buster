@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Travel Explorer | Adventure Awaits</title>
+    <meta name="description" content="Explore nature, adventure trips and vacation packages with Travel Explorer.">
+    <meta name="keywords" content="travel, adventure, vacation, booking, nature">
+    <meta name="author" content="Travel Explorer">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Open Graph for Social Media -->
+    <meta property="og:title" content="Travel Explorer">
+    <meta property="og:description" content="Create unforgettable outdoor adventures with us.">
+    <meta property="og:type" content="website">
+
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;800&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<!-- ================= HEADER ================= -->
+<header class="header">
+    <nav class="navbar container" aria-label="Main Navigation">
+
+        <div class="navbar__logo" role="banner">
+            TravelExplorer
+        </div>
+
+        <form role="search">
+            <label for="search" class="visually-hidden">Search Destination</label>
+            <input type="search" id="search" placeholder="Search destination..." class="navbar__search">
+        </form>
+
+        <ul class="navbar__menu">
+            <li><a href="#">Adventure</a></li>
+            <li><a href="#">About</a></li>
+            <li><a href="#">Blogs</a></li>
+            <li><a href="#">Book Now</a></li>
+            <li><a href="#" class="btn btn--outline">Login</a></li>
+        </ul>
+
+    </nav>
+</header>
+
+<!-- ================= MAIN CONTENT ================= -->
+<main>
+
+    <!-- HERO SECTION -->
+    <section class="hero" aria-labelledby="hero-title">
+        <div class="hero__content">
+            <h1 id="hero-title">Adventure Awaits</h1>
+            <p>Create unforgettable outdoor experiences with us.</p>
+            <a href="#" class="btn btn--primary">Explore Now</a>
+        </div>
+    </section>
+
+    <!-- STATS SECTION -->
+    <section class="stats" aria-label="Company Achievements">
+        <div class="container stats__wrapper">
+            <article class="stat-box">
+                <h2>12K+</h2>
+                <p>Successful Trips</p>
+            </article>
+
+            <article class="stat-box">
+                <h2>2K+</h2>
+                <p>Happy Clients</p>
+            </article>
+
+            <article class="stat-box">
+                <h2>15+</h2>
+                <p>Years Experience</p>
+            </article>
+
+            <article class="stat-box">
+                <h2>25</h2>
+                <p>Global Awards</p>
+            </article>
+        </div>
+    </section>
+
+    <!-- WONDERS SECTION -->
+    <section class="wonders container" aria-labelledby="wonders-title">
+
+        <header>
+            <h2 id="wonders-title" class="section-title">The Wonders of Nature</h2>
+            <p class="section-subtitle">
+                Discover breathtaking destinations and authentic travel experiences.
+            </p>
+        </header>
+
+        <div class="card-grid">
+
+            <article class="card">
+                <img src="https://images.unsplash.com/photo-1549366021-9f761d450615?auto=format&fit=crop&w=800&q=80"
+                     alt="Mountain adventure travel">
+                <div class="card__content">
+                    <h3>Mountain Tours</h3>
+                    <p>Explore high peaks and fresh air adventures.</p>
+                </div>
+            </article>
+
+            <article class="card">
+                <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=800&q=80"
+                     alt="Beach vacation destination">
+                <div class="card__content">
+                    <h3>Beach Holidays</h3>
+                    <p>Relax with crystal-clear waters and sandy shores.</p>
+                </div>
+            </article>
+
+            <article class="card">
+                <img src="https://images.unsplash.com/photo-1476514525535-07fb3b4ae5f1?auto=format&fit=crop&w=800&q=80"
+                     alt="Forest camping experience">
+                <div class="card__content card__content--highlight">
+                    <h3>Forest Camping</h3>
+                    <p>Reconnect with nature in peaceful forests.</p>
+                </div>
+            </article>
+
+            <article class="card">
+                <img src="https://images.unsplash.com/photo-1469474968028-56623f02e42e?auto=format&fit=crop&w=800&q=80"
+                     alt="Desert safari adventure">
+                <div class="card__content">
+                    <h3>Desert Safari</h3>
+                    <p>Experience thrilling desert adventures and sunsets.</p>
+                </div>
+            </article>
+
+        </div>
+    </section>
+
+    <!-- VACATION SECTION -->
+    <section class="vacation container" aria-labelledby="vacation-title">
+
+        <div class="vacation__images">
+            <img src="https://images.unsplash.com/photo-1501785888041-af3ef285b470?auto=format&fit=crop&w=600&q=80"
+                 alt="Nature scenic view">
+            <img src="https://images.unsplash.com/photo-1469474968028-56623f02e42e?auto=format&fit=crop&w=600&q=80"
+                 alt="Beautiful landscape view">
+            <img src="https://images.unsplash.com/photo-1549880181-56a44cf4a9a0?auto=format&fit=crop&w=600&q=80"
+                 alt="Green mountain view">
+            <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=600&q=80"
+                 alt="Sunset nature view">
+        </div>
+
+        <div class="vacation__content">
+            <h2 id="vacation-title">Make Your Vacation Perfect</h2>
+            <p>
+                From family trips to adventure escapes, we provide tailored experiences for every traveler.
+            </p>
+            <a href="#" class="btn btn--yellow">Book Now</a>
+        </div>
+
+    </section>
+
+</main>
+
+<!-- ================= FOOTER ================= -->
+<footer class="footer">
+    <div class="container">
+        <p>© 2026 Travel Explorer. All rights reserved.</p>
+    </div>
+</footer>
+
+</body>
+</html>
+<script src="https://unpkg.com/scrollreveal"></script>
+<script>
+    ScrollReveal().reveal('.hero__content', {
+        duration: 1500,
+        origin: 'bottom',
+        distance: '50px',
+        easing: 'ease-in-out'
+    });
+
+    ScrollReveal().reveal('.stat-box', {
+        duration: 1200,
+        interval: 200,
+        origin: 'bottom',
+        distance: '30px'
+    });
+
+    ScrollReveal().reveal('.card', {
+        duration: 1200,
+        interval: 200,
+        origin: 'bottom',
+        distance: '40px'
+    });
+
+    ScrollReveal().reveal('.vacation__content, .vacation__images', {
+        duration: 1500,
+        origin: 'left',
+        distance: '50px'
+    });
+</script>

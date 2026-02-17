@@ -1,0 +1,309 @@
+/* ================= GLOBAL ================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background: linear-gradient(135deg, #081b29, #0f2a3f);
+    color: #fff;
+    line-height: 1.6;
+}
+
+/* ================= CONTAINER ================= */
+
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: auto;
+}
+
+/* ================= NAVBAR (GLASS EFFECT) ================= */
+
+.header {
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    backdrop-filter: blur(12px);
+    background: rgba(7, 24, 34, 0.6);
+    border-bottom: 1px solid rgba(255,255,255,0.1);
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 18px 0;
+}
+
+.navbar__logo {
+    font-size: 24px;
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+
+.navbar__search {
+    padding: 8px 15px;
+    border-radius: 25px;
+    border: none;
+    outline: none;
+}
+
+.navbar__menu {
+    display: flex;
+    list-style: none;
+    gap: 25px;
+}
+
+.navbar__menu a {
+    text-decoration: none;
+    color: white;
+    position: relative;
+    transition: 0.3s ease;
+}
+
+.navbar__menu a:hover {
+    color: #c4b23c;
+}
+
+/* ================= BUTTONS ================= */
+
+.btn {
+    padding: 10px 24px;
+    border-radius: 30px;
+    text-decoration: none;
+    transition: all 0.3s ease;
+    display: inline-block;
+    font-weight: 500;
+}
+
+.btn--outline {
+    border: 1px solid white;
+    color: white;
+}
+
+.btn--primary {
+    background: transparent;
+    border: 1px solid white;
+    color: white;
+}
+
+.btn--yellow {
+    background: #c4b23c;
+    color: black;
+    font-weight: 600;
+}
+
+.btn:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.4);
+}
+
+/* ================= HERO ================= */
+
+.hero {
+    height: 100vh;
+    background: url('https://images.unsplash.com/photo-1501785888041-af3ef285b470?auto=format&fit=crop&w=1600&q=80') center/cover no-repeat fixed;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    position: relative;
+}
+
+.hero::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(to bottom, rgba(0,0,0,0.6), rgba(0,0,0,0.4));
+}
+
+.hero__content {
+    position: relative;
+    z-index: 2;
+    animation: fadeUp 1.5s ease;
+}
+
+.hero h1 {
+    font-size: 70px;
+    font-weight: 800;
+    letter-spacing: 2px;
+}
+
+.hero p {
+    margin: 20px 0;
+    font-size: 18px;
+}
+
+/* ================= STATS ================= */
+
+.stats {
+    background: #000;
+    padding: 60px 0;
+}
+
+.stats__wrapper {
+    display: flex;
+    justify-content: space-between;
+    text-align: center;
+}
+
+.stat-box {
+    transition: 0.3s ease;
+}
+
+.stat-box:hover {
+    transform: translateY(-8px);
+}
+
+.stat-box h2 {
+    font-size: 36px;
+    color: #c4b23c;
+}
+
+/* ================= WONDERS ================= */
+
+.wonders {
+    padding: 100px 0;
+    text-align: center;
+}
+
+.section-title {
+    font-size: 36px;
+    margin-bottom: 10px;
+}
+
+.section-subtitle {
+    margin-bottom: 50px;
+    color: #ccc;
+}
+
+.card-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 25px;
+}
+
+.card {
+    overflow: hidden;
+    border-radius: 15px;
+    position: relative;
+    box-shadow: 0 15px 40px rgba(0,0,0,0.4);
+    transition: transform 0.4s ease;
+}
+
+.card:hover {
+    transform: translateY(-10px);
+}
+
+.card img {
+    width: 100%;
+    height: 320px;
+    object-fit: cover;
+    transition: transform 0.6s ease;
+}
+
+.card:hover img {
+    transform: scale(1.1);
+}
+
+.card__content {
+    position: absolute;
+    bottom: 0;
+    padding: 20px;
+    width: 100%;
+    background: rgba(0,0,0,0.7);
+}
+
+.card__content--highlight {
+    background: #c4b23c;
+    color: black;
+}
+
+/* ================= VACATION ================= */
+
+.vacation {
+    display: flex;
+    gap: 50px;
+    align-items: center;
+    padding: 100px 0;
+    flex-wrap: wrap;
+}
+
+.vacation__images {
+    flex: 1;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 15px;
+}
+
+.vacation__images img {
+    width: 100%;
+    border-radius: 15px;
+    transition: 0.4s ease;
+}
+
+.vacation__images img:hover {
+    transform: scale(1.05);
+}
+
+.vacation__content {
+    flex: 1;
+}
+
+/* ================= FOOTER ================= */
+
+.footer {
+    background: #000;
+    text-align: center;
+    padding: 25px 0;
+    color: #aaa;
+}
+
+/* ================= ANIMATION ================= */
+
+@keyframes fadeUp {
+    from {
+        opacity: 0;
+        transform: translateY(40px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* ================= RESPONSIVE ================= */
+
+@media (max-width: 768px) {
+
+    .navbar {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .navbar__menu {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .stats__wrapper {
+        flex-direction: column;
+        gap: 30px;
+    }
+
+    .hero h1 {
+        font-size: 42px;
+    }
+
+    .vacation {
+        flex-direction: column;
+    }
+}
